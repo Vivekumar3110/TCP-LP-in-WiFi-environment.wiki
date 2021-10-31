@@ -1,6 +1,7 @@
-This is a wiki for Assignment in CS415.
+### This is weekly progress of Assignment in Wireless Netwokr(CS405)
 
-#Week 1
-
-
-#Week 2
+***
+## Week1(18 - 24 October,2021)
+* Read the paper on TCP-LP named **TCP-LP: A Distributed Algorithm for Low Priority**
+**Data Transfer**
+* 
