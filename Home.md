@@ -1,4 +1,4 @@
-# This is weekly progress of Assignment in Wireless Netwokr(CS405)
+# This is weekly progress of Assignment in Wireless Network(CS405)
 ## Weekly Progress
 
 ### Week1(18 - 24 October,2021)
