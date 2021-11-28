@@ -24,7 +24,8 @@
 * initial plan was to implement on tree topology but we didn't able to do it so we then shifted on Adhoc topology.
 
 ### Week6 (22 - 28 November,2021)
-* implemented Adhoc topology  and created design document for the assignment.
-* implemented pRp topology successfully. Code is present in scratch/tcp_lp/pRp_tcp-lp.cc .
+* implemented Adhoc topology. Code is present in scratch/tcp_lp/adhoc_topology_tcp-lp.cc 
+* implemented pRp topology successfully. Code is present in scratch/tcp_lp/pRp_tcp-lp.cc 
+* Created design document for the assignment and explained the work done.
 
 
