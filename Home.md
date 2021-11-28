@@ -15,16 +15,15 @@
 * Successfully installed and compiled ns-3 of version 3.35.
 
 ### Week3 (1 - 7 November,2021)
-* Worked on Topologies use for evaluation
+* Discussed different topologies like dumbell,tree and Adhoc that which one should be used for evaluation of TCP_LP.
 * Read paper on tcp-lp evaluation suite. 
-* learned regarding ns-3 using online resources.
+* learned regarding ns-3 using online resources so that we can write code for evaluation of topology.
 
 
-### Week4 (8 - 16 October,2021)
-* Discussed topology to be used
-* initial plan was to implement on tree topology but we then shifted on Adhoc topology
+### Week4 & Week5 (8 - 21 November,2021)
+* initial plan was to implement on tree topology but we didn't able to do it so we then shifted on Adhoc topology.
 
-### Week5 (17 - 28 October,2021)
-* implemented Adhoc topology
+### Week6 (22 - 28 November,2021)
+* implemented Adhoc topology without any error and created design document for the assignment.
 
 
