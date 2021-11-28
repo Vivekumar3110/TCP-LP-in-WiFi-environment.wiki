@@ -14,3 +14,17 @@
 * Synchronised the remote github repository with the local repository.
 * Successfully installed and compiled ns-3 of version 3.35.
 
+### Week3 (1 - 7 November,2021)
+* Worked on Topologies use for evaluation
+* Read paper on tcp-lp evaluation suite. 
+* learned regarding ns-3 using online resources.
+
+
+### Week4 (8 - 16 October,2021)
+* Discussed topology to be used
+* initial plan was to implement on tree topology but we then shifted on Adhoc topology
+
+### Week5 (17 - 28 October,2021)
+* implemented Adhoc topology
+
+
