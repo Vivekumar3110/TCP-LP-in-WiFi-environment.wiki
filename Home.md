@@ -16,7 +16,7 @@
 
 ### Week3 (1 - 7 November,2021)
 * Discussed different topologies like dumbell,tree and Adhoc that which one should be used for evaluation of TCP_LP.
-* Read paper on tcp-lp evaluation suite. 
+* Read paper on tcp-lp evaluation suite and how to implement a topology in ns3
 * learned regarding ns-3 using online resources so that we can write code for evaluation of topology.
 
 
